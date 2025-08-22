@@ -1,0 +1,33 @@
+requirements:
+
+Java 17 or newer
+Minecraft version 1.20.1
+Forge 47.4.0 for 1.20.1 (installer included)
+
+insert folder "mods", "config", and "resourcepacks" in your .minecraft, located in C:/Users/*yourusername*/AppData/Roaming
+
+OPTIONAL! you can copy my options.txt too if you want a lot of pre-setted up controls (warning: fancy graphics and 32 load & simulation radius is set!)
+
+
+how to allocate more than 4gb of ram to your minecraft installation:
+
+for microsoft minecraft launcher:
+
+Open the Minecraft Launcher:
+Launch the official Minecraft launcher on your computer. 
+2. Go to Installations:
+Navigate to the "Installations" tab. 
+3. Edit the Profile:
+Find the profile you want to modify (e.g., the latest release or a specific modpack). 
+Click the three dots next to the profile and select "Edit". 
+4. Access JVM Arguments:
+Click on "More Options" and Locate the "JVM Arguments" field. 
+5. Modify the Argument:
+The default JVM argument often looks like -Xmx2G, which means 2GB of RAM.
+Change the number after -Xmx to the desired amount of RAM you want to allocate (e.g., -Xmx4G for 4GB, -Xmx6G for 6GB).
+You can use M for megabytes (e.g., -Xmx4096M) if you prefer. 
+
+other (pirate) launchers:
+
+click on launcher settings
+modify ram in game tab
